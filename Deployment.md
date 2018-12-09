@@ -12,3 +12,8 @@ The managed identity must be added to the Azure AD directory role "User Administ
 
 `$faSpn | Select-Object ObjectId, ObjectType, AlternativeNames, AppId, DisplayName, ServicePrincipalType`
 
+`$role = Get-AzureADDirectoryRole | Where-Object {$_.DisplayName -eq "User Account Administrator"}`
+
+`Add-AzureADDirectoryRoleMember -ObjectId $role.ObjectId -RefObjectId $faSpn.ObjectId`
+
+`Get-AzureADDirectoryRoleMember -ObjectId $role.ObjectId  `
