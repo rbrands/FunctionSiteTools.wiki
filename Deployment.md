@@ -7,6 +7,6 @@ Follow these instructions to deploy the functions to Azure Functions:
 
 The managed identity must be added to the Azure AD directory role "User Administrator". Use the following PowerShell commands (authenticate as Global Administrator)
 <code>
-connect-azuread
-$faSpn = Get-AzureADServicePrincipal -SearchString "name of the functions app"
+    connect-azuread
+    $faSpn = Get-AzureADServicePrincipal -SearchString "name of the functions app"
 </code>
