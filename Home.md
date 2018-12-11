@@ -11,6 +11,10 @@ The following functions are provided:
 * [[QueueLogToDb]] - Receives a logging message as HTTP Post request and pushes it to the message queue.
 * [[TranslateText]] - Translates the given text with Azure Cognitive Services
 
+* [[SendMail]] - Send messages received from a message queue via SendGrid
+
+* [[QueueSendMail]] - Saves email message on queue to be delivered via SendGrid
+
 
 
 
