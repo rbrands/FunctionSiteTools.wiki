@@ -13,5 +13,24 @@ A message should be a Json document like this:
 	"clientInfo": "Description of Client/browser"
 }
 ```
+The following example shows how to write into the Messasge Queue with C#
+```C#
+        public async Task LogToDb(ActivityLogItem logItem)
+        {
+            // Create the queue client.
+            CloudQueueClient queueClient = _storageAccount.CreateCloudQueueClient();
+            // Retrieve a reference to a container.
+            CloudQueue queue = queueClient.GetQueueReference("logging");
+            // Create the queue if it doesn't already exist
+            await queue.CreateIfNotExistsAsync();
+            logItem.Tenant = _functionsConfig.DbTenant;
+            string serializedLogActivity = JsonConvert.SerializeObject(logItem);
+            // Create a message and add it to the queue.
+            CloudQueueMessage queueMessage = new CloudQueueMessage(serializedLogActivity);
+            await queue.AddMessageAsync(queueMessage);
+
+            return;
+        }
+```
 
 This message is written with a TTL of 2 days to CosmosDB. The connection string for this database must be stored as application Setting "CosmosDBConnection". Configure the Attributes of the function with the database name and collection.
