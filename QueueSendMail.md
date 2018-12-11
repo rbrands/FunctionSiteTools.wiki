@@ -1,0 +1,1 @@
+Receives amail via HTTP request and stores it in messasge queue. For Details see [[SendMail]]
