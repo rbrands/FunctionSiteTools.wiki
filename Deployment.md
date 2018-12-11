@@ -14,3 +14,7 @@ $role = Get-AzureADDirectoryRole | Where-Object {$_.DisplayName -eq "User Accoun
 Add-AzureADDirectoryRoleMember -ObjectId $role.ObjectId -RefObjectId $faSpn.ObjectId
 Get-AzureADDirectoryRoleMember -ObjectId $role.ObjectId
 ```
+
+The following application Settings ared used:
+* AzureWebJobsStorage - Connection string to access the storage account associated with the Azure Functions. Needed by [[LogToDb]] and [[QueueLogToDb]]
+* CosmosDBConnection - Connection to access CosmosDB, needed by [[LogToDb]]
