@@ -19,3 +19,4 @@ The following application settings ared used:
 * AzureWebJobsStorage - Connection string to access the storage account associated with the Azure Functions. Needed by [[LogToDb]] and [[QueueLogToDb]]
 * CosmosDBConnection - Connection to access CosmosDB, needed by [[LogToDb]]
 * TranslatorApiKey - Key to be used by [[TranslateText]] for consuming Azure Cognitive Services
+* SendGridApiKey - ApiKey for SendGrid, used by [[SendMail]]
