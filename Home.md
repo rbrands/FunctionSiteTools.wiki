@@ -1,8 +1,8 @@
 Welcome to the FunctionSiteTools wiki!
 
-This collection of Azure Functions is intended to be used from Web Apps. And btw these are examples to start with Azure Functions as serverless computing Approach.
+This collection of Azure Functions is intended to be used from Web Apps. And btw these examples can be used to start with Azure Functions as serverless computing approach.
 
-See [[Deployment]] for deployment instructions. Use a tool like Postman to test the functions.
+See [[Deployment]] for deployment instructions. Use a tool like Postman to test the functions. For all functions called per Http-request configure header x-functions-key with a valid function key (to be configured in Azure Functions App). The Content-Type of Http-Request should be application/json
 
 The following functions are provided:
 * [[Ping]] - testing if Azure Functions are available
