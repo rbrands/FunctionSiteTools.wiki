@@ -17,8 +17,9 @@ The following example shows how to write into the Messasge Queue with C#
 ```C#
         public async Task LogToDb(ActivityLogItem logItem)
         {
+            CloudStorageAccount storageAccount = CloudStorageAccount.Parse(_functionsConfig.StorageConnectionString);
             // Create the queue client.
-            CloudQueueClient queueClient = _storageAccount.CreateCloudQueueClient();
+            CloudQueueClient queueClient = storageAccount.CreateCloudQueueClient();
             // Retrieve a reference to a container.
             CloudQueue queue = queueClient.GetQueueReference("logging");
             // Create the queue if it doesn't already exist
