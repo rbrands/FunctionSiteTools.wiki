@@ -3,7 +3,7 @@ This function reads a message intended to be used as activity log for an applica
 From connection string "AzureWebJobsStorage" the connection to a Azure Storage Account is read. Normally this will be the Storage Account associated with the Azure Functions App during creation. Messages are read from message queue "logging".
 
 A message should be a Json document like this:
-```
+```JavaScript
 {
 	"tenant": "MyTenant",
 	"category": "Info",
