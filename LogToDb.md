@@ -35,3 +35,5 @@ The following example shows how to write into the Messasge Queue with C#
 ```
 
 This message is written with a TTL of 2 days to CosmosDB. The connection string for this database must be stored as application Setting "CosmosDBConnection". Configure the Attributes of the function with the database name and collection.
+
+To use the logging via HTTPS use [[QueueLogToDb]]
