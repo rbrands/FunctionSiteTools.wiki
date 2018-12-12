@@ -1,4 +1,4 @@
-This function uses the managed identity of the Function App to read all members of the given group from Azure AD. Use param "id" for guid of group.
+This function uses the managed identity of the Function App to read all members of the given group from Azure AD. Use param "id" for guid of group. See [[https://docs.microsoft.com/en-us/graph/api/group-list-members?view=graph-rest-1.0]] for details.
 
 Example answer:
 ```
