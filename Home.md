@@ -7,6 +7,7 @@ See [[Deployment]] for deployment instructions. Use a tool like Postman to test 
 The following functions are provided:
 * [[Ping]] - testing if Azure Functions are available
 * [[ReadGroups]] - Get all groups the given user is member of in the associated Azure AD
+* [[ReadGroupMembers]] - Get all members of the given Group in Azure AS
 * [[LogToDb]] - Reads a logging message from a queue and writes it to CosmosDB
 * [[QueueLogToDb]] - Receives a logging message as HTTP Post request and pushes it to the message queue.
 * [[TranslateText]] - Translates the given text with Azure Cognitive Services
