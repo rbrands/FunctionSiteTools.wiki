@@ -7,31 +7,31 @@ Example answer:
         "@odata.type": "#microsoft.graph.user",
         "id": "207c23b3-4ebc-4c8b-b657-1d200d509908",
         "businessPhones": [
-            "+49 2219322417"
+            "+49 xxxxx"
         ],
         "displayName": "Robert Brands",
         "givenName": "Robert",
-        "jobTitle": "Pascha",
+        "jobTitle": "Jobtitle",
         "mail": "mail@robert-brands.com",
-        "mobilePhone": "+49 1777521225",
+        "mobilePhone": "+49 xxxx",
         "officeLocation": null,
         "preferredLanguage": "de-DE",
         "surname": "Brands",
-        "userPrincipalName": "robert@riwa4.de"
+        "userPrincipalName": "upn"
     },
     {
         "@odata.type": "#microsoft.graph.user",
         "id": "091c4513-b343-4e56-9406-378e6401b702",
         "businessPhones": [],
-        "displayName": "robert.brands@microsoft.com",
+        "displayName": "Robert Brands 2",
         "givenName": null,
         "jobTitle": null,
-        "mail": "robert.brands@microsoft.com",
+        "mail": "<mail>",
         "mobilePhone": null,
         "officeLocation": null,
         "preferredLanguage": null,
         "surname": null,
-        "userPrincipalName": "robert.brands_microsoft.com#EXT#@rbrandspobox.onmicrosoft.com"
+        "userPrincipalName": "<upn>"
     }
 ]
 ```
