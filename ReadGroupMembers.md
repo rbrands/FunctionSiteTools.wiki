@@ -1,0 +1,1 @@
+This function uses the managed identity of the Function App to read all members of the given group from Azure AD. Use param "id" for guid of group.
