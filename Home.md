@@ -11,6 +11,7 @@ The following functions are provided:
 * [[LogToDb]] - Reads a logging message from a queue and writes it to CosmosDB
 * [[QueueLogToDb]] - Receives a logging message as HTTP Post request and pushes it to the message queue.
 * [[TranslateText]] - Translates the given text with Azure Cognitive Services
+* [[AnalyzeImage]] - Analyzes an image given via url
 
 * [[SendMail]] - Send messages received from a message queue via SendGrid
 
