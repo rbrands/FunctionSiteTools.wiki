@@ -1,2 +1,2 @@
-The image with the given url is analyzed with all Features provided by Azure Cognitive Services (West-Europe), see [https://westus.dev.cognitive.microsoft.com/docs/services/5adf991815e1060e6355ad44/operations/56f91f2e778daf14a499e1fa] for details.
-Configure 
+The image with the given url is analyzed with all Features provided by Azure Cognitive Services (West-Europe), see [[https://westus.dev.cognitive.microsoft.com/docs/services/5adf991815e1060e6355ad44/operations/56f91f2e778daf14a499e1fa]] for details.
+Configure AppSetting ComputerVisionApiKey for this function.
