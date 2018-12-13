@@ -28,3 +28,4 @@ The following application settings ared used:
 * CosmosDBConnection - Connection to access CosmosDB, needed by [[LogToDb]]
 * TranslatorApiKey - Key to be used by [[TranslateText]] for consuming Azure Cognitive Services
 * SendGridApiKey - ApiKey for SendGrid, used by [[SendMail]]
+* ComputerVisionApiKey - ApiKey for Azure Cognitive Services, used by [[AnalyzeImage]] and [[DescribeImage]]
