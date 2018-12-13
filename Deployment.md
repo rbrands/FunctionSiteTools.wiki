@@ -14,6 +14,14 @@ $role = Get-AzureADDirectoryRole | Where-Object {$_.DisplayName -eq "User Accoun
 Add-AzureADDirectoryRoleMember -ObjectId $role.ObjectId -RefObjectId $faSpn.ObjectId
 Get-AzureADDirectoryRoleMember -ObjectId $role.ObjectId
 ```
+For [[InviteUser]] to work the permission User.Invite.All has to be added. See [https://stackoverflow.com/questions/52557766/assigning-microsoft-graph-permissions-to-azure-managed-service-identity] for details. Use the following PowerShell commands:
+```PowerShell
+$graph = Get-AzureADServicePrincipal -Filter "AppId eq '00000003-0000-0000-c000-000000000000'"
+$perm = $graph.AppRoles | Where-Object {$_.Value -eq 'User.Invite.All'}
+$msi = Get-AzureADServicePrincipal -SearchString "{you function app Name}"
+New-AzureADServiceAppRoleAssignment -Id $perm.Id -ObjectId $msi.ObjectId -PrincipalId $msi.ObjectId -ResourceId $graph.ObjectId
+```
+The last command returns with a "Forbidden" error, but the required permission will be added to the serivce principal. 
 
 The following application settings ared used:
 * AzureWebJobsStorage - Connection string to access the storage account associated with the Azure Functions. Needed by [[LogToDb]] and [[QueueLogToDb]]
