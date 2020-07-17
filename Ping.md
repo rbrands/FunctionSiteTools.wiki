@@ -5,7 +5,7 @@ Sample request body request send with Content-Type application/json to <function
 
 `{ "name": "Robert" }`
 
-Set header x-function-key corresponding function key or host key of the application.
+Set header x-functions-key corresponding function key or host key of the application.
 
 
 
